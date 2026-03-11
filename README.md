@@ -2,6 +2,10 @@
 
 An MCP (Model Context Protocol) server designed to securely control and monitor macOS environments, specifically optimized for use with LM Studio.
 
+## Demo
+
+https://github.com/hady2010/macos-mcp/raw/main/demo.mov
+
 ## Features
 
 - **mac_system_report**: Generates comprehensive system diagnostic reports (OS version, CPU, Memory, Disk).
